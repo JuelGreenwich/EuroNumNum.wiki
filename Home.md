@@ -1,3 +1,7 @@
 Welcome to the Food-Game wiki!
 
-We are the NumNum society who will accept num nums as currency 
+Juel Miah 
+Rose Nepthys Homayoun
+Iasmina-Maria Leagan
+Nantharatnam Miller 
+
