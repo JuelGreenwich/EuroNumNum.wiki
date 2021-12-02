@@ -48,7 +48,7 @@ Graphical User Interfaces
 * ###  Multimedia
 The Website of the exhibition will include the game to enhance the chances of promotion.
 * ###  UI
-•	Consistent actions 
+-	Consistent actions 
 -	Consistent UI design 
 -	Menu buttons
 -	Exit Button 
