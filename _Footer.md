@@ -1,1 +1,1 @@
-footer
+A word document of the Requirements is attached above.
