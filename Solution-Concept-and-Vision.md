@@ -45,9 +45,9 @@ Skeuomorphism can be implemented as the player will have to go to each stand rep
 
 ## 5. Interface paradigm(s) (see lecture notes)
 Graphical User Interfaces 
-* ###  Multimedia
-The Website of the exhibition will include the game to enhance the chances of promotion.
-* ###  UI
+###  Multimedia
+* The Website of the exhibition will include the game to enhance the chances of promotion.
+###  UI
 -	Consistent actions 
 -	Consistent UI design 
 -	Menu buttons
