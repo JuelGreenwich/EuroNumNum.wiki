@@ -18,6 +18,20 @@
 
 
 
+# Problem/Gap/opportunity
+## Problem:
+*  Not all European countries can be represented. 
+## Opportunity: 
+* For people to learn about other countries and cultures.
+* Learn recipes and ingredients coming from different countries.
+## Gap:
+* In an industry where they promote using a website, we use a game which is :
+* Immersive 
+* Interactive 
+* Learning 
+* Fun
+
+
 
 # Project Design Concept
 
