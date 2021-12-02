@@ -1,6 +1,8 @@
 
 # Brain Storming
 
+![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Screenshot%202021-12-02%20at%2016.47.13.png)
+
 
 
 
