@@ -34,6 +34,10 @@
 # Colour
 The colour yellow can be used in the game as it is a colour that connotates good taste, happiness, and excitement (Schmitt, 1995). Red compinged with yellow simulates appetite that invites consumers and encourages eating (Kumar, 2018). In his book Role and Importance of Colour in Marketing (2018), Sanjit Kumar Dash explains how different Genders have different perceptions. The colour yellow is considered childish or a young colour; therefore, a combination of red and blue is more suitable for adults. The game colour scheme will have yellow and red to invite the consumers and make them want to try the foods and ingredients in real life. The colour blue will also be added to balance out the yellow and invite the targeting audience: young adults/adults.
 
+# Fonts
+
+![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(27).png)
+
 
 
 # Project Design Concept
