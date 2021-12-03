@@ -8,7 +8,9 @@ a. Artist page with all the artistic work, e.g., concept art, etc.
 b. Designer page with all the design work, e.g., UI, sketches, prototypes, etc.
 
 # Developer/programmer page
-c. Developer/programmer page with all the technical work, e.g., mechanics, etc.
+  Iasmina-Maria Leagan 
+
+
 
 # Any other roles
 d. Any other roles – to be confirmed with me.
