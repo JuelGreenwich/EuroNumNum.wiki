@@ -1,4 +1,4 @@
-Welcome to the Food-Game wiki!
+Welcome to the EuroFoodExpo wiki!
 
 Juel Miah 
 Rose Nepthys Homayoun
