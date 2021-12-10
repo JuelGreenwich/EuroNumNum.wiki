@@ -51,7 +51,7 @@ work/contributions based on their role(s):
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(18).png)
 ### Camera
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(19).png)
-
+### Pseudocode for some core mechanics
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(22).png)
 
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(21).png)
