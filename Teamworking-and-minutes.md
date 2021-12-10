@@ -1,3 +1,5 @@
+# Microsoft Teams was used in means of communication for virtual meetings.
+
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/1.PNG)
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/2.PNG)
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/3.PNG)
