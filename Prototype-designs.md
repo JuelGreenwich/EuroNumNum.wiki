@@ -47,9 +47,9 @@ work/contributions based on their role(s):
 
 # Developer/programmer page
   ## Iasmina-Maria Leagan 
-
+### Menu System
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(18).png)
-
+### Camera
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(19).png)
 
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(22).png)
