@@ -20,8 +20,7 @@
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Screenshot%202021-12-02%20at%2017.49.55.png)
 
 ## Programmers
-## Iasmina Maria Leagan
-## Juel Miah
+## Iasmina Maria Leagan && Juel Miah
 
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/MicrosoftTeams-image%20(30).png)
 
