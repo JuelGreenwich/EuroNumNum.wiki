@@ -21,3 +21,25 @@ https://freesound.org/people/ondrosik/sounds/372568/ - Slovakian Music
 https://freesound.org/people/Legnalegna55/sounds/547343/ - Clicking Sound 1 
 https://freesound.org/people/oussamaben/sounds/514833/ - Clicking Sound 2
 https://freesound.org/people/ForgetfulGardener/sounds/522183/ - Clicking Sound 3
+
+## Danish Music 
+
+https://freesound.org/people/drogue/sounds/9290/
+https://freesound.org/people/InspectorJ/sounds/404555/
+https://freesound.org/people/szegvari/sounds/516209/
+
+## Spanish Music 
+
+https://freesound.org/people/digifishmusic/sounds/41989/
+https://freesound.org/people/Robinhood76/sounds/63612/
+https://freesound.org/people/MarleneAyni/sounds/89608/
+https://freesound.org/people/Satoration/sounds/57299/
+
+## Main Menu Music 
+
+https://freesound.org/people/digifishmusic/sounds/41986/
+https://freesound.org/people/Satoration/sounds/57300/
+
+## Cross Sound
+
+https://freesound.org/people/conradts/sounds/186007/
