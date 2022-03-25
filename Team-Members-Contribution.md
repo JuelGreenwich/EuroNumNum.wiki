@@ -36,6 +36,42 @@ Animation:​
 * Animation tree (character movement + idle)​
 * Animation Script ​
 
+* All scripts were coded using Visual Studio Code​
+
+
+
+# Programmer - Iasmina​
+
+Mechanics (programming)*:​
+
+Drag and Drop: ​
+
+* Hand movement​
+* Add into bowl​
+
+Level (stand):​
+
+* Shopping Order (all 4 stands + shop) ​
+* Change the bowl/pot/pan you add the ingredients into​
+* Chopping ingredients ​
+* Chopping board​
+* Knife (all 4 stands)​
+* Meatballs scoop​
+* Breaking eggs​
+* Change plates (Denmark)​
+​
+Lists: ​
+
+* List change (stands/shop)​
+* Crossing steps​
+​
+Scene Switch:​
+
+* Saving system when switching scenes (+Juel)​
+* Change entry panels based on player's location​
+
 ​
 
-* All scripts were coded using Visual Studio Code​
+* All scripts were coded using Visual Studio, for unity!​
+
+
