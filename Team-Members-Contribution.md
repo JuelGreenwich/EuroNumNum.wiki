@@ -39,7 +39,6 @@ Animation:​
 * All scripts were coded using Visual Studio Code​
 
 
-
 # Programmer - Iasmina​ Maria​ Leagan
 
 Mechanics (programming)*:​
