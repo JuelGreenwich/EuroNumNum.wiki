@@ -87,5 +87,42 @@ Scene Switch:​
 * Audio has been created for the sound effects and music for the game. Audio files were used from freesound. They have been edited with adobe audition. 
 
 
+# Artist and Designer - Rose​
 
+2D assets:​
+
+* Belgium ingredients​
+* Slovakia ingredients​
+* Denmark ingredients ​
+* Spain ingredients​
+​
+
+3D models:​
+
+* Bowls​
+* Waffle Maker​
+* Meatball scoop​
+* Counter​
+* Stove
+
+UI:​
+
+* Main Menu​
+* Level entry panel​
+* Pause panel​
+* Well done panel ​
+* Congratulation panel
+
+Level Design:​
+
+* Cooking Interfaces​
+* Shop Interface
+
+Audio:​
+
+* Belgium Music​
+* Slovakian Music​
+* Background Music​
+* Well done pane sound​
+* Click sound
 
