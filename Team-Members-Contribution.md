@@ -6,37 +6,37 @@ Programmer-Juel
 
 Mechanics (programming) *:​
 
-​
-
 Scene Switch:​
 
-The player can change scenes when pressing Enter​
+* The player can change scenes when pressing Enter​
+* Saving system (+ Iasmina)​
 
-Saving system (+ Iasmina)​
+Menu:​
 
+* Main Menu​
+* Pause Menu​
+* Exit Menu​
+
+UI:​
+
+* Credits panel​
+* Buttons​
+* Panels Changing
 ​
+Audio​:
 
-Audio​
-
-Audio Manager (music + sound effects)​
-
-Sounds for buttons​
-
-​
+* Audio Manager (music + sound effects)​
+* Sounds for buttons​
 
 Character:​
 
-Character Movement ​
-
-NavMesh​
-
-​
+* Character Movement ​
+* NavMesh​
 
 Animation:​
 
-Animation tree (character movement + idle)​
-
-Animation Script ​
+* Animation tree (character movement + idle)​
+* Animation Script ​
 
 ​
 
