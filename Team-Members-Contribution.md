@@ -2,7 +2,7 @@ Team Members Contribution
 
 # Programmer - Juel Miah
 
-Mechanics (programming) *:​
+Mechanics (programming):​
 
 Scene Switch:​
 
@@ -39,7 +39,7 @@ Animation:​
 
 # Programmer - Iasmina​ Maria​ Leagan
 
-Mechanics (programming)*:​
+Mechanics (programming):​
 
 
 Drag and Drop: ​
