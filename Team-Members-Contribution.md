@@ -1,8 +1,6 @@
 Team Members Contribution 
 
-# Juel Miah 
-
-Programmer-Juel
+# Programmer - Juel Miah
 
 Mechanics (programming) *:​
 
