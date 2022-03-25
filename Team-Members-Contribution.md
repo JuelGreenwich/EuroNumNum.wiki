@@ -78,7 +78,7 @@ Scene Switch:​
 * All scripts were coded using Visual Studio, for unity!​
 
 
-#Design and Audio - Nantharatnam​ Miller
+# Design and Audio - Nantharatnam​ Miller
 
 * Modelled cooking equipment, the character and the stands for the game. They have been made with 3D maya software. It is for the purpose of the player to interact with the level of the game. ​
 
