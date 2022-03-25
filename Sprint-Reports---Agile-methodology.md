@@ -1,4 +1,4 @@
-# Sprint reports
+# Sprint reports:
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Sprint/Sprint1.PNG)
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Sprint/Sprint2.1.PNG)
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Sprint/Sprint2.2.PNG)
@@ -10,7 +10,7 @@
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Sprint/Sprint5.2.PNG)
 
 
-# Minutes
+# Minutes:
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Mins/Mins1.PNG)
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Mins/Mins2.PNG)
 ![](https://github.com/JuelGreenwich/EuroNumNum/blob/main/Mins/Mins3.PNG)
