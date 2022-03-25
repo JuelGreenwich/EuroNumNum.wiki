@@ -44,10 +44,12 @@ Animation:​
 
 Mechanics (programming)*:​
 
+
 Drag and Drop: ​
 
 * Hand movement​
 * Add into bowl​
+
 
 Level (stand):​
 
@@ -66,6 +68,7 @@ Lists: ​
 * List change (stands/shop)​
 * Crossing steps​
 ​
+
 Scene Switch:​
 
 * Saving system when switching scenes (+Juel)​
