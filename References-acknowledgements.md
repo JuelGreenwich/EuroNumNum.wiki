@@ -14,46 +14,26 @@ Team14, Ghost Town Games (2018) Overcooked 2. [PlayStation 4, PlayStation 5, Xbo
 
 Group 11 Project
 
-# Music references: 
-## Cooking Sounds
-https://freesound.org/people/bassboybg/sounds/353910/ - Frying Sound 1
-https://freesound.org/people/tosha73/sounds/540778/ - Knife Sound 
-https://freesound.org/people/MTJohnson/sounds/426307/ - Cracking Egg Sound
-https://freesound.org/people/wobesound/sounds/488400/ - Flour Sound 
-https://freesound.org/people/rucisko/sounds/343744/ - Boiling Sound 
-https://freesound.org/people/arseniiv/sounds/380657/ - Mixing Omlette Sound 
+MAC and Nipper (the dog) (2010). Antique Phonograph Music Program [Various Artists]. [online] freemusicarchive.org. Available at: https://freemusicarchive.org/music/Antique_Phonograph_Music_Program_Various_Artists [Accessed 24 Mar. 2022].
 
-## Music
+Matyas, E. (2014). ISLAND DREAMING. Soundimage.org. Available at: https://soundimage.org/wp-content/uploads/2014/03/Island-Dreaming.mp3 [Accessed 24 Mar. 2022].
 
-https://freesound.org/people/TheScriabin/sounds/404952/ - Spanish Music 
-https://freesound.org/people/Andrew%20Duke/sounds/2432/?page=1#comment - Danish Music 
-https://freesound.org/people/klankbeeld/sounds/202334/ - Belgium Music 
-https://freesound.org/people/ondrosik/sounds/372568/ - Slovakian Music 
+Ramir C, M. (n.d.). Lazy Camel. Mixkit. Available at: https://mixkit.co/free-stock-music/tag/eastern/.
 
-## Clicking Sounds 
+ZapSplat (2022). Cartoon success fanfare Sound Effect - Download FREE - ZapSplat. ZapSplat - Download free sound effects. Available at: https://www.zapsplat.com/music/cartoon-success-fanfare/ [Accessed 24 Mar. 2022].
 
-https://freesound.org/people/Legnalegna55/sounds/547343/ - Clicking Sound 1 
-https://freesound.org/people/oussamaben/sounds/514833/ - Clicking Sound 2
-https://freesound.org/people/ForgetfulGardener/sounds/522183/ - Clicking Sound 3
+Zapsplat (n.d.). Action – Lip Sound. Available at: https://www.zapsplat.com/music/action-lip-sound/.
 
-## Danish Music 
+Cooking Sounds In Game(UR):
+MarleneAnyi (2021). chopping onions.wav by MarleneAyni. [online] Freesound. Available at: https://freesound.org/people/MarleneAyni/sounds/569389/ [Accessed 24 Mar. 2022].
 
-https://freesound.org/people/drogue/sounds/9290/
-https://freesound.org/people/InspectorJ/sounds/404555/
-https://freesound.org/people/szegvari/sounds/516209/
+MTJohnson (2018). Cracking Egg.wav by MTJohnson. [online] Freesound. Available at: https://freesound.org/people/MTJohnson/sounds/426307/ [Accessed 24 Mar. 2022].
 
-## Spanish Music 
+rucisko (2016). bubbling hot pot 01 by rucisko. [online] Freesound. Available at: https://freesound.org/people/rucisko/sounds/343744/ [Accessed 24 Mar. 2022].
 
-https://freesound.org/people/digifishmusic/sounds/41989/
-https://freesound.org/people/Robinhood76/sounds/63612/
-https://freesound.org/people/MarleneAyni/sounds/89608/
-https://freesound.org/people/Satoration/sounds/57299/
+Music for the game (UR):
+Danish Music:
+drogue (2005). acchordian.aif by drogue. [online] Freesound. Available at: https://freesound.org/people/drogue/sounds/9290/ [Accessed 24 Mar. 2022].
 
-## Main Menu Music 
-
-https://freesound.org/people/digifishmusic/sounds/41986/
-https://freesound.org/people/Satoration/sounds/57300/
-
-## Cross Sound
-
-https://freesound.org/people/conradts/sounds/186007/
+Spanish Music
+digifishmusic (2007). Flamenco Loop 6.wav by digifishmusic. [online] Freesound. Available at: https://freesound.org/people/digifishmusic/sounds/41989/ [Accessed 24 Mar. 2022].
