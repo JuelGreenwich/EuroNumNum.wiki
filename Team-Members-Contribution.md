@@ -40,7 +40,7 @@ Animation:​
 
 
 
-# Programmer - Iasmina​
+# Programmer - Iasmina​ Maria​ Leagan
 
 Mechanics (programming)*:​
 
@@ -74,8 +74,18 @@ Scene Switch:​
 * Saving system when switching scenes (+Juel)​
 * Change entry panels based on player's location​
 
-​
 
 * All scripts were coded using Visual Studio, for unity!​
+
+
+#Design and Audio - Nantharatnam​ Miller
+
+* Modelled cooking equipment, the character and the stands for the game. They have been made with 3D maya software. It is for the purpose of the player to interact with the level of the game. ​
+
+* The animation for the character has been made with 3D Maya. The animation has been rigged using joints, it allows the character to walk around the exhibition.​
+
+* Audio has been created for the sound effects and music for the game. Audio files were used from freesound. They have been edited with adobe audition. 
+
+
 
 
