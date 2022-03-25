@@ -87,7 +87,7 @@ Scene Switch:​
 * Audio has been created for the sound effects and music for the game. Audio files were used from freesound. They have been edited with adobe audition. 
 
 
-# Artist and Designer - Rose​
+# Artist and Designer - Rose Nepthys​ Homayoun​​
 
 2D assets:​
 
