@@ -12,7 +12,9 @@ NetRat (n.d.). European map 3D.
 
 Team14, Ghost Town Games (2018) Overcooked 2. [PlayStation 4, PlayStation 5, Xbox One, Nintendo Switch, Xbox Series and Series S, macOS, Microsoft Windows, Linux, Amazon Luna]. United Kingdom: Team17
 
-Group 11 Project
+# Group 11 Project
+
+## Music and Sound effects
 
 MAC and Nipper (the dog) (2010). Antique Phonograph Music Program [Various Artists]. [online] freemusicarchive.org. Available at: https://freemusicarchive.org/music/Antique_Phonograph_Music_Program_Various_Artists [Accessed 24 Mar. 2022].
 
