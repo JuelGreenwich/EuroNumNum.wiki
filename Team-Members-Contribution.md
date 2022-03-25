@@ -79,11 +79,24 @@ Scene Switch:​
 
 # Design and Audio - Nantharatnam​ Miller
 
-* Modelled cooking equipment, the character and the stands for the game. They have been made with 3D maya software. It is for the purpose of the player to interact with the level of the game. ​
+3D models:​
 
-* The animation for the character has been made with 3D Maya. The animation has been rigged using joints, it allows the character to walk around the exhibition.​
+* Cooking equipment
+* The character ​
+* Stands ​
 
-* Audio has been created for the sound effects and music for the game. Audio files were used from freesound. They have been edited with adobe audition. 
+Animation:​
+
+* Character movement​
+* Character idle​
+
+Audio: ​
+
+* Sound effects ​
+* Denmark music  ​
+* Spain music​
+
+* All 3D models and animations were created using Maya ​The sounds were edited using Adobe audition​
 
 
 # Artist and Designer - Rose Nepthys​ Homayoun​​
