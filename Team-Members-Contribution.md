@@ -36,8 +36,6 @@ Animation:​
 * Animation tree (character movement + idle)​
 * Animation Script ​
 
-* All scripts were coded using Visual Studio Code​
-
 
 # Programmer - Iasmina​ Maria​ Leagan
 
@@ -74,9 +72,6 @@ Scene Switch:​
 * Change entry panels based on player's location​
 
 
-* All scripts were coded using Visual Studio, for unity!​
-
-
 # Design and Audio - Nantharatnam​ Miller
 
 3D models:​
@@ -95,8 +90,6 @@ Audio: ​
 * Sound effects ​
 * Denmark music  ​
 * Spain music​
-
-* All 3D models and animations were created using Maya ​The sounds were edited using Adobe audition​
 
 
 # Artist and Designer - Rose Nepthys​ Homayoun​​
